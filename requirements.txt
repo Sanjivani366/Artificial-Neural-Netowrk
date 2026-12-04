@@ -1,0 +1,5 @@
+flask
+gunicorn
+keras
+tensorflow-cpu
+numpy
