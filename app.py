@@ -9,7 +9,7 @@ import keras
 
 app = Flask(__name__)
 
-MODEL_PATH = os.environ.get("MODEL_PATH", "model.pkl")
+MODEL_PATH = os.environ.get("MODEL_PATH", "ANN.pkl")
 NUM_FEATURES = 10
 
 
